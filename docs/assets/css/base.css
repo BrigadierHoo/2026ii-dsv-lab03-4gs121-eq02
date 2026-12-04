@@ -242,14 +242,80 @@ main {
 /* ---------------------------------------------------------------------
    8. Contenido: secciones, listas, cita y lateral
    --------------------------------------------------------------------- */
+main > section {
+  margin-block: var(--e5);
+}
 
+main > section h2 {
+  margin: 0 0 var(--e3);
+  padding-bottom: var(--e2);
+  border-bottom: 3px solid var(--primario);
+}
+
+main > section > :is(p, ul, ol, blockquote) {
+  max-width: 65ch; /* líneas de lectura de unos 65 caracteres */
+}
+
+dfn {
+  font-style: italic;
+  font-weight: 600;
+  color: var(--primario);
+}
+
+abbr[title] {
+  text-decoration: underline dotted;
+  text-underline-offset: 0.2em;
+  cursor: help;
+}
+
+blockquote {
+  margin: var(--e3) 0;
+  padding: var(--e2) var(--e3);
+  border-left: 4px solid var(--primario);
+  border-radius: 0 var(--radio) var(--radio) 0;
+  background-color: var(--fila);
+}
+
+main > aside {
+  margin-bottom: var(--e4);
+  padding: var(--e3);
+  border: 1px solid var(--borde-campo);
+  border-top: 4px solid var(--primario);
+  border-radius: var(--radio);
+  background-color: var(--superficie);
+}
+
+main > aside h2 {
+  margin-top: 0;
+  font-size: 1.125rem;
+}
 
 /* ---------------------------------------------------------------------
    9. Pie
    --------------------------------------------------------------------- */
+body > footer {
+  margin-top: var(--e5);
+  padding: var(--e3);
+  background-color: var(--cabecera);
+  color: var(--cabecera-texto);
+  font-size: 0.875rem;
+}
 
+body > footer a {
+  color: var(--cabecera-texto);
+}
+
+body > footer a[href^="#"] {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.5rem; /* 24 px */
+}
 
 /* ---------------------------------------------------------------------
    10. Preferencias del usuario
    --------------------------------------------------------------------- */
-
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
