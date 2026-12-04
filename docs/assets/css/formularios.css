@@ -17,6 +17,34 @@
       Cada fieldset es una tarjeta y una cuadrícula de una columna; gap
       separa los controles sin márgenes en cada uno.
    --------------------------------------------------------------------- */
+form>fieldset {
+   display: grid;
+   grid-template-columns: 1fr;
+   gap: var(--e3);
+   min-width: 0;
+   margin: 0 0 var(--e4);
+   padding: var(--e4);
+   background: var(--superficie);
+   border: 1px solid var(--borde-campo);
+   border-radius: var(--radio);
+}
+
+form fieldset p {
+   margin: 0;
+}
+
+form legend {
+   padding-inline: var(--e2);
+   font-family: var(--fuente-titulos);
+   font-size: 1.25rem;
+   font-weight: 700;
+   color: var(--tinta);
+}
+
+form p[id^="ayuda"] {
+   font-size: 0.875rem;
+   color: var(--texto-suave);
+}
 
 
 /* ---------------------------------------------------------------------
@@ -59,4 +87,3 @@
 /* ---------------------------------------------------------------------
    7. Botones
    --------------------------------------------------------------------- */
-
