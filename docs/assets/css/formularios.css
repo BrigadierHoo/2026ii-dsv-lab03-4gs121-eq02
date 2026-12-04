@@ -210,3 +210,22 @@ form fieldset textarea:user-invalid {
 /* ---------------------------------------------------------------------
    7. Botones
    --------------------------------------------------------------------- */
+form button {
+   min-height: 44px;
+   padding: var(--e2) var(--e4);
+   font: inherit;
+   font-weight: 600;
+   border: 2px solid var(--primario);
+   border-radius: var(--radio);
+   cursor: pointer;
+}
+
+form button[type="submit"] {
+   color: var(--superficie);
+   background: var(--primario);
+}
+
+form button[type="reset"] {
+   color: var(--primario);
+   background: transparent;
+}
