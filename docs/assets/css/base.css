@@ -74,17 +74,64 @@
       Alojada en assets/fonts/: la política de seguridad del sitio solo
       admite recursos propios ('self'). Licencia SIL OFL en OFL.txt.
    --------------------------------------------------------------------- */
-
+@font-face {
+  font-family: "Lora";
+  src: url("../fonts/lora-700.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap; /* el texto se ve mientras la fuente se descarga */
+}
 
 /* ---------------------------------------------------------------------
    3. Base del documento
    --------------------------------------------------------------------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
 
+body {
+  margin: 0;
+  background-color: var(--fondo);
+  color: var(--tinta);
+  font-family: var(--fuente-texto);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--fuente-titulos);
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: clamp(1.25rem, 1rem + 1.5vw, 1.75rem);
+}
 
 /* ---------------------------------------------------------------------
    4. Enlace para saltar al contenido y foco visible
    --------------------------------------------------------------------- */
+a[href="#contenido"] {
+  position: absolute;
+  top: -4rem;
+  left: var(--e2);
+  z-index: 10;
+  padding: var(--e2) var(--e3);
+  background-color: var(--superficie);
+  color: var(--primario);
+  border: 2px solid var(--primario);
+  border-radius: var(--radio);
+}
 
+a[href="#contenido"]:focus {
+  top: var(--e2);
+}
+
+:focus-visible {
+  outline: 3px solid var(--primario);
+  outline-offset: 2px;
+}
 
 /* ---------------------------------------------------------------------
    5. Cabecera
