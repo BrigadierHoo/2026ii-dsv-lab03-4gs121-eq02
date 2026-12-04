@@ -201,6 +201,10 @@ form>fieldset>p:has(> input[type="checkbox"])>a {
       campo o intenta enviar: no marca en rojo un formulario recién
       abierto. El borde más grueso no depende solo del color.
    --------------------------------------------------------------------- */
+form fieldset input:user-invalid,
+form fieldset textarea:user-invalid {
+   border: 2px solid var(--error);
+}
 
 
 /* ---------------------------------------------------------------------
