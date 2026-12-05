@@ -319,3 +319,10 @@ body > footer a[href^="#"] {
     scroll-behavior: smooth;
   }
 }
+
+/* Ajuste de accesibilidad del enlace de contacto */
+footer a[href^="mailto:"] {
+    display: inline-flex;
+    align-items: center;
+    min-height: 24px;
+}
